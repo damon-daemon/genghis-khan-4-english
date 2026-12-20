@@ -23,7 +23,8 @@ SET = {'Main': {'ConfirmPowerOff': 'false', 'SaveStateOnExit': 'false', 'CreateS
        'Debug': {'EnableGDBServer': 'true', 'GDBServerPort': '2345'},
        'Hacks': {'ExportSharedMemory': 'true'},
        'Audio': {'Backend': 'Null'},
-       'Hotkeys': {'Screenshot': '%s/Guide' % PADID, 'SaveSelectedSaveState': '%s/RightStick' % PADID, 'LoadSelectedSaveState': '%s/LeftStick' % PADID},
+       'Hotkeys': {'Screenshot': '%s/LeftStick' % PADID, 'SaveSelectedSaveState': '%s/RightStick' % PADID,  # never Guide: Steam opens
+                   'LoadSelectedSaveState': ''},
        'GameList': {'RecursivePaths': '', 'Paths': ''},
        'Pad1': dict({k: '%s/%s' % (PADID, v) for k, v in SDL.items()}, Type='DigitalController'),
        'Logging': {'LogLevel': 'Info', 'LogToFile': 'true', 'LogToConsole': 'true'}}

@@ -1,11 +1,11 @@
 #!/bin/bash
 # hshot.sh out.png : native-resolution screenshot of the headless DuckStation (Screenshot
-# hotkey = vpad Mode button -> build/dsh/duckstation/screenshots/, moved to out.png)
+# hotkey = vpad L3; never Mode/Guide: Steam opens on it -> build/dsh/duckstation/screenshots/, moved to out.png)
 D=$(cd "$(dirname "$0")" && pwd); PY="$D/../../.venv/bin/python"
 S="$D/../../build/dsh/duckstation/screenshots"
 out=$(realpath -m "$1"); rm -f "$out"
 before=$(ls -t "$S" 2>/dev/null | head -1)
-"$PY" "$D/vpad.py" hold Mode 150 >/dev/null
+"$PY" "$D/vpad.py" hold L3 150 >/dev/null
 for i in $(seq 1 40); do
   new=$(ls -t "$S" 2>/dev/null | head -1)
   if [ -n "$new" ] && [ "$new" != "$before" ]; then for j in $(seq 1 30); do  # wait until the PNG is complete

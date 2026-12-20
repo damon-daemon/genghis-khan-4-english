@@ -381,7 +381,7 @@ WAR:801d27a4	Unit %s %s
 WAR:801d27b0	Def   %-3u
 WAR:801d27bc	State %2s
 WAR:801d27c8	Norm
-WAR:801d27d0	Mass
+WAR:801d27d0	Unis
 WAR:801d27d8	Chrg
 WAR:801d27e0	Fire
 WAR:801d27e8	Arrow

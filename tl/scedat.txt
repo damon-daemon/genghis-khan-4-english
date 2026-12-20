@@ -340,7 +340,7 @@ SCEDAT1:03343	Li Anquan
 SCEDAT1:03376	Muhammad Ghori
 SCEDAT1:033a9	Ghiyath al-Din
 SCEDAT1:033dc	Aibak
-SCEDAT1:0340f	Bakhtiyar Khilji
+SCEDAT1:0340f	B. Khilji
 SCEDAT1:03442	Qabacha
 SCEDAT1:03475	Yildiz
 SCEDAT1:034a8	Iltutmish
@@ -399,7 +399,7 @@ SCEDAT1:03f04	Vladimir
 SCEDAT1:03f37	William II
 SCEDAT1:03f6a	Tancred
 SCEDAT1:03f9d	Michael Scot
-SCEDAT1:03fd0	Orio Mastropiero
+SCEDAT1:03fd0	O. Mastropiero
 SCEDAT1:04003	Enrico Dandolo
 SCEDAT1:04036	St. Francis
 SCEDAT1:04069	Frederick I
@@ -417,7 +417,7 @@ SCEDAT1:0429a	Louis IX
 SCEDAT1:042cd	Henry II
 SCEDAT1:04300	John of Brienne
 SCEDAT1:04333	Guy de Lusignan
-SCEDAT1:04366	Philip of Alsace
+SCEDAT1:04366	Philip d'Alsace
 SCEDAT1:04399	Villard
 SCEDAT1:043cc	Richard I
 SCEDAT1:043ff	John
@@ -456,7 +456,7 @@ SCEDAT1:04a5f	Guo Shoujing
 SCEDAT1:04a92	Juvayni
 SCEDAT1:04ac5	Sverre
 SCEDAT1:04af8	Haakon III
-SCEDAT1:04b2b	Snorri Sturluson
+SCEDAT1:04b2b	S. Sturluson
 SCEDAT1:04b5e	Yasuhira
 SCEDAT1:04b91	Kunihira
 SCEDAT1:04bc4	Conrad
@@ -776,7 +776,7 @@ SCEDAT2:02448	Hojo Munemasa
 SCEDAT2:0247b	Hojo Sadatoki
 SCEDAT2:024ae	Shoni Sukeyoshi
 SCEDAT2:024e1	Otomo Yoriyasu
-SCEDAT2:02514	Takezaki Suenaga
+SCEDAT2:02514	T. Suenaga
 SCEDAT2:02547	Adachi Yasumori
 SCEDAT2:0257a	Wonjong
 SCEDAT2:025ad	Kim Bang-gyeong
@@ -886,7 +886,7 @@ SCEDAT2:03a32	Thomas Aquinas
 SCEDAT2:03a65	Nogaret
 SCEDAT2:03a98	Pierre
 SCEDAT2:03acb	Henry III
-SCEDAT2:03afe	Earl of Cornwall
+SCEDAT2:03afe	Lord Cornwall
 SCEDAT2:03b31	Edward I
 SCEDAT2:03b64	Duns Scotus
 SCEDAT2:03b97	Roger Bacon
@@ -896,7 +896,7 @@ SCEDAT2:03c30	Pedro III
 SCEDAT2:03c63	Ramon Llull
 SCEDAT2:03c96	Manuel
 SCEDAT2:03cc9	Guido
-SCEDAT2:03cfc	Ashikaga Takauji
+SCEDAT2:03cfc	A. Takauji
 SCEDAT2:03d2f	Nitta Yoshisada
 SCEDAT2:03d62	Masashige
 SCEDAT2:03d95	Zhu Yuanzhang

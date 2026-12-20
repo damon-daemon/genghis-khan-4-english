@@ -22,8 +22,11 @@ WRAP_PX, PAGE = 208, 3                 # court dialogue box 224 px (session 9); 
 LINE_B = 40                            # = vwf.LINE_B: event pages are 128-byte slots (session 16)
 # per-block box (px, lines per page); filled in during the emulator pass
 BOX = {b: (224, 4, 999) for b in range(12, 19)}   # biographies (ruler select, session 14): no byte cap
-NOPAGE = set(range(12, 19))            # boxes that never page: more lines draw outside the frame
-# culture item screen (block 09, records name / description / effect; issue #4): the picture covers the
+# city descriptions (block 34, records name / description; issue #8): City > Info > Details > Info, the box
+# grows to at most 5 lines and never pages (more lines are dropped); the Japanese fills 5 x 16 kanji = 256 px
+BOX[34] = (248, 5, 999)
+NOPAGE = set(range(12, 19)) | {34}     # boxes that never page: more lines draw outside the frame
+# culture item screen (blocks 09 and 28 = the list's second half, issue #8; records name / description / effect; issue #4): the picture covers the
 # first 80 px of description lines 1-4 (the Japanese pads them with 5 full-width spaces), 6 lines fit
 # above the 'Effect' label and 4 below it. Box = (px, lines, byte cap[, indented lines, indent px]).
 ITEM_BOX = {0: (256, 1, 999), 1: (256, 6, 999, 4, 80), 2: (256, 4, 999)}
@@ -138,7 +141,7 @@ def box_of(b, i=0):
     """Box of record i of block b (None = no wrap: block 0 words)."""
     if b == 0:
         return None
-    if b == 9:
+    if b in (9, 28):
         return ITEM_BOX[i % 3]
     if b == 22:
         return UNIT_BOX[i % 3]
@@ -146,7 +149,7 @@ def box_of(b, i=0):
 
 
 def nopage(b, i=0):
-    return b in NOPAGE or b in (9, 22)
+    return b in NOPAGE or b in (9, 22, 28)
 
 
 def wrap(en, px=WRAP_PX, maxb=LINE_B, ind_n=0, ind_px=0):

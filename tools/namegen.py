@@ -24,6 +24,7 @@ STRCPY, STRCAT, RAND = 0x80035040, 0x80034f20, 0x80089c24
 SET_NAME, SET_NAME_END = 0x80079d08, 0x80079d48
 SETTERS = (SET_NAME, 0x800b79b0, 0x8006e094)            # identical 0x40-byte functions
 NAME_MAX = 16
+NORM_MAX = 15        # generated officer names: 16 chars leave no column gap in the Generals list (#8)
 
 BASE, BASE_END = 0x800a4078, 0x800a4220
 BASE_CODE = 68 * 4
@@ -171,7 +172,7 @@ def norm():
         ('addu', 't0', 't1', 'zero'),
         'length:',
         ('subu', 't3', 't5', 'a1'),
-        ('sltiu', 't3', 't3', NAME_MAX + 1),
+        ('sltiu', 't3', 't3', NORM_MAX + 1),
         ('bnez', 't3', 'set'),
         ('addu', 't5', 'a1', 'zero'),
         'space:',                                # first space after the first letter

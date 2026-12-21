@@ -564,8 +564,8 @@ ITEMS = {
     # stroke index 7 with a ring of index 1 on a plain tile (6 / 5)
     ('GRP/BUTTON', 12): [{'kind': 'pixel', 'box': (k * 16, 0, k * 16 + 15, 15), 'font': 'small', 'ink': 7,
                           'outline': 1, 'flat': 6 if k == 0 else 5} for k in range(2)],
-    # road pieces strip: 'remove' label at the right end (transparent ground)
-    ('GRP/MAINCG2', 38): [{'kind': 'pixel', 'box': (220, 15, 255, 31), 'font': 'mid', 'ink': 10, 'outline': 15, 'flat': 0}],
+    # road pieces strip: 'remove' label in the last 32-px cell (x 224+; x 192-223 is the four-way road tile, #11)
+    ('GRP/MAINCG2', 38): [{'kind': 'pixel', 'box': (224, 15, 255, 31), 'font': 'small', 'ink': 10, 'outline': 15, 'flat': 0}],
     # feast: stamina bar label (8bpp 32x16, stone frame)
     ('GRP2/TDINNER', 4): [{'kind': 'pixel', 'box': (2, 1, 29, 14), 'font': 'mid', 'ink': (246, 156, 8),
                            'shadow': ((0, 0, 106), 1, 1), 'noise': [(65, 65, 65), (57, 57, 82), (41, 41, 41)]}],

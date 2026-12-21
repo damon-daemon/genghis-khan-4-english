@@ -8,16 +8,16 @@ Kurultai
 Council
 
 @2002
-versatile
+\sversatile
 
 @2002.1
-political
+\spolitical
 
 @2002.2
-martial
+\smartial
 
 @2002.3
-strategic
+\sstrategic
 
 @2003
 well connected
@@ -218,10 +218,10 @@ I understand your talent. Shall we join our strength?
 At last I have met someone like you.\pWill you work for me?
 
 @2018.1
-Will you use your {C2002} talent in {02850201}?
+Will you use your{C2002} talent in {02850201}?
 
 @2018.2
-Will you use your {C2002} talent in my {02850201}?
+Will you use your{C2002} talent in my {02850201}?
 
 @2018.3
 {C4}, will you lend me your strength?
